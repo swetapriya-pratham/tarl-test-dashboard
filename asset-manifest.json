@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tarl-test-dashboard/static/css/main.e6c13ad2.css",
+    "main.js": "/tarl-test-dashboard/static/js/main.a9c08070.js",
+    "static/js/453.f3d7d4b7.chunk.js": "/tarl-test-dashboard/static/js/453.f3d7d4b7.chunk.js",
+    "index.html": "/tarl-test-dashboard/index.html",
+    "main.e6c13ad2.css.map": "/tarl-test-dashboard/static/css/main.e6c13ad2.css.map",
+    "main.a9c08070.js.map": "/tarl-test-dashboard/static/js/main.a9c08070.js.map",
+    "453.f3d7d4b7.chunk.js.map": "/tarl-test-dashboard/static/js/453.f3d7d4b7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a9c08070.js"
+  ]
+}
